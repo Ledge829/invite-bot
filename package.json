@@ -1,0 +1,8 @@
+{
+  "name": "invite-bot",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "test": "node test/logic.test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "discord.js": "^14.16.0" }
+}

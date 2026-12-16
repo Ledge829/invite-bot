@@ -1,0 +1,7 @@
+{
+  "embeds": [{ "title": "🎄 Christmas Event", "description": "Press a button for instructions.", "color": 15158332 }],
+  "buttons": [
+    { "label": "How to join", "style": "green", "reply": { "content": "1. Create your own invite link\n2. Share it with friends\n3. Check progress with /invites check" } },
+    { "label": "Video guide", "style": "red", "reply": { "content": "Watch this:", "files": ["media:guide"] } }
+  ]
+}
